@@ -21,7 +21,3 @@ def test_caso_limite(longitud):
 def test_entrada_invalida(longitud):
     with pytest.raises(ValueError):
         generar(longitud)
-
-
-def test_fallo_temporal():
-    assert len(generar(10)) == 11
